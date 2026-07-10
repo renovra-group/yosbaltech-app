@@ -1,0 +1,572 @@
+{
+  "@@locale": "en",
+  "loginWelcome": "Welcome",
+  "@loginWelcome": {
+    "description": "Saludo principal del header de la pantalla de login"
+  },
+  "loginSubtitle": "Sign in to continue",
+  "@loginSubtitle": {
+    "description": "Subtítulo bajo el saludo del login"
+  },
+  "chooseProfile": "Choose your profile",
+  "@chooseProfile": {
+    "description": "Etiqueta sobre el selector de rol"
+  },
+  "roleCustomer": "Customer",
+  "roleVendor": "Vendor",
+  "roleAdmin": "Admin",
+  "emailLabel": "Email",
+  "passwordLabel": "Password",
+  "forgotPassword": "Forgot Password?",
+  "loginTitle": "Login",
+  "@loginTitle": {
+    "description": "Título centrado de la sección de login"
+  },
+  "loginButton": "Login",
+  "emailRequired": "Enter your email",
+  "emailInvalid": "Enter a valid email",
+  "passwordRequired": "Enter your password",
+  "comingSoon": "Coming soon",
+  "termsOfUse": "Terms of Use (EULA)",
+  "privacyPolicy": "Privacy Policy",
+  "continueWithGoogle": "Continue with Google",
+  "continueWithApple": "Continue with Apple",
+  "orDivider": "or",
+  "noAccountPrompt": "Don't have an account?",
+  "signUpLink": "Sign up",
+  "vendorRegisterTitle": "Create your vendor account",
+  "vendorRegisterSubtitle": "Use your personal details to create manual access",
+  "vendorRegisterManualFlowTitle": "Manual registration with verification",
+  "vendorRegisterManualFlowDescription": "We will send you a 6-digit code. Then you can request activation with a Yosbal company.",
+  "businessNameLabel": "Business name (optional)",
+  "businessNameRequired": "Enter your business name",
+  "contactFirstNameLabel": "First name",
+  "contactFirstNameRequired": "Enter your first name",
+  "contactLastNameLabel": "Last name",
+  "contactLastNameRequired": "Enter your last name",
+  "phoneLabel": "Phone",
+  "phoneRequired": "Enter your phone number",
+  "taxIdLabel": "Tax ID (optional)",
+  "passwordMinLength": "Password must be at least 8 characters",
+  "registerButton": "Create account",
+  "haveAccountPrompt": "Already have an account?",
+  "signInLink": "Sign in",
+  "verifyEmailTitle": "Verify your email",
+  "verifyEmailSubtitle": "We sent a 6-digit code to {email}",
+  "@verifyEmailSubtitle": {
+    "description": "Subtítulo de la pantalla de verificación OTP con el email destino",
+    "placeholders": {
+      "email": {"type": "String"}
+    }
+  },
+  "otpLabel": "Verification code",
+  "otpRequired": "Enter the code",
+  "otpInvalidLength": "The code has 6 digits",
+  "verifyButton": "Verify",
+  "resendOtpButton": "Resend code",
+  "resendOtpCooldown": "Resend in {seconds}s",
+  "@resendOtpCooldown": {
+    "description": "Texto del botón de reenvío durante el cooldown",
+    "placeholders": {
+      "seconds": {"type": "int"}
+    }
+  },
+  "otpResent": "We sent you a new code",
+  "registrationSuccess": "Account created. Verify your email to continue.",
+  "errorInvalidCredentials": "Incorrect email or password",
+  "errorInvalidOtp": "Invalid or expired code",
+  "errorRateLimited": "Too many attempts. Try again later.",
+  "errorEmailTaken": "That email is already registered",
+  "errorSessionExpired": "Your session expired. Sign in again.",
+  "errorNetwork": "Connection error. Check your internet.",
+  "errorUnknown": "Something went wrong. Try again.",
+  "vendorProfileOpen": "Open vendor profile",
+  "vendorProfileTitle": "Vendor profile",
+  "vendorProfilePersonalSection": "Personal information",
+  "vendorProfileBusinessSection": "Business information",
+  "vendorProfileAttachmentsSection": "Attachments",
+  "vendorProfileStatusLabel": "Status",
+  "vendorProfileBusinessEmpty": "Complete your business profile",
+  "vendorProfileChangeAvatar": "Change avatar",
+  "vendorProfileChooseGallery": "Choose from gallery",
+  "vendorProfileChooseCamera": "Take a photo",
+  "vendorProfileSaveButton": "Save changes",
+  "vendorProfileLogoutButton": "Sign out",
+  "vendorProfileSaved": "Profile updated",
+  "vendorProfileNoChanges": "No changes to save",
+  "vendorProfileAvatarSaved": "Avatar updated",
+  "vendorProfileAttachmentSaved": "Attachment uploaded",
+  "vendorProfileAttachmentDeleted": "Attachment deleted",
+  "vendorProfileAddAttachment": "Add",
+  "vendorProfileNoAttachments": "No attachments yet. Add images that help companies validate your profile.",
+  "vendorProfileDeleteAttachmentTitle": "Delete attachment?",
+  "vendorProfileDeleteAttachmentMessage": "This removes the file from your profile.",
+  "vendorProfileDeleteButton": "Delete",
+  "vendorProfileErrorTaxIdConflict": "That Tax ID is already registered.",
+  "vendorProfileErrorForbidden": "You cannot update this profile right now.",
+  "vendorProfileErrorInvalidFile": "Choose a valid image file.",
+  "vendorLinksTitle": "Activate your vendor profile",
+  "vendorLinksCompaniesTab": "Companies",
+  "vendorLinksInvitesTab": "Invites",
+  "vendorLinksDirectoryTitle": "Request access",
+  "vendorLinksDirectorySubtitle": "Find active Yosbal companies and ask to work with them.",
+  "vendorLinksInvitesTitle": "Pending invitations",
+  "vendorLinksInvitesSubtitle": "Accept invitations from companies that already invited you.",
+  "vendorLinksSearchLabel": "Search companies",
+  "vendorLinksRequestAccessButton": "Request access",
+  "vendorLinksRequestDialogTitle": "Request access to {companyName}",
+  "@vendorLinksRequestDialogTitle": {
+    "description": "Title for the dialog used to request a link with a subscriber",
+    "placeholders": {
+      "companyName": {"type": "String"}
+    }
+  },
+  "vendorLinksRequestMessageLabel": "Message (optional)",
+  "vendorLinksSendRequestButton": "Send request",
+  "vendorLinksCancelButton": "Cancel",
+  "vendorLinksRequestSent": "Request sent. The company will review it.",
+  "vendorLinksInviteAccepted": "Invitation accepted. Your vendor profile is active.",
+  "vendorLinksInviteCancelled": "Invitation cancelled.",
+  "vendorLinksNoCompaniesTitle": "No companies found",
+  "vendorLinksNoCompaniesMessage": "Try a different search or come back later.",
+  "vendorLinksNoInvitesTitle": "No pending invites",
+  "vendorLinksNoInvitesMessage": "When a company invites you, it will appear here.",
+  "vendorLinksInvitePendingLabel": "Invitation pending",
+  "vendorLinksAcceptButton": "Accept",
+  "vendorLinksRejectButton": "Reject",
+  "vendorLinksEnterButton": "Enter",
+  "vendorLinksActiveRequired": "You need an active company link to enter.",
+  "vendorLinksBlockedTitle": "Link a company first",
+  "vendorLinksBlockedHint": "Request access above or check the Invites tab.",
+  "vendorLinksPendingRequests": "{count, plural, =1{You have 1 pending request} other{You have {count} pending requests}}",
+  "@vendorLinksPendingRequests": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "vendorLinksReadyMessage": "Your vendor profile is active. You can enter now.",
+  "vendorLinksVerifying": "Checking your link…",
+  "vendorLinksVerifyError": "We couldn't verify your link. Check your connection.",
+  "vendorLinksRetryButton": "Try again",
+  "vendorLinksCompanyFallback": "Yosbal company",
+  "vendorLinksStatusNone": "No link",
+  "vendorLinksStatusPending": "Pending",
+  "vendorLinksStatusActive": "Linked",
+  "vendorLinksStatusSuspended": "Suspended",
+  "vendorLinksStatusRejected": "Rejected",
+  "vendorLinksStatusCancelled": "Cancelled",
+  "vendorLinksStatusUnknown": "Unknown",
+  "vendorLinksErrorUnauthorized": "Your session expired. Sign in again.",
+  "vendorLinksErrorConflict": "There is already an active or pending request.",
+  "vendorLinksErrorForbidden": "You cannot perform this action right now.",
+  "vendorSelectCompanyTitle": "Choose a company",
+  "vendorSelectCompanySubtitle": "Select the company you want to work with now. Your dashboard will show only that company's projects and tasks.",
+  "vendorSelectCompanyActiveLabel": "Active connection",
+  "vendorSelectCompanyEmptyTitle": "No active companies",
+  "vendorSelectCompanyEmptyMessage": "Accept an invitation or request access before entering your dashboard.",
+  "dashboardNoProjects": "You have no assigned contracts with this company yet.",
+  "dashboardErrorForbidden": "You do not have access to this company, or the company is not available.",
+  "dashboardErrorNotFound": "Your vendor profile is not registered in this company yet.",
+  "dashboardErrorUnknown": "We could not load your dashboard. Try again.",
+  "dashboardLoadingMoreContracts": "Loading more contracts…",
+  "projectStatusDraft": "Draft",
+  "projectStatusPendingApproval": "Pending approval",
+  "projectStatusActive": "Active",
+  "projectStatusInProgress": "In progress",
+  "projectStatusOnHold": "On hold",
+  "projectStatusCompleted": "Completed",
+  "projectStatusPending": "Pending",
+  "projectStatusCancelled": "Cancelled",
+  "projectStatusUnknown": "Unknown",
+  "contractStatusActionAccept": "Accept",
+  "contractStatusActionReject": "Reject",
+  "contractStatusActionStart": "Start",
+  "contractStatusActionComplete": "Complete",
+  "contractStatusCancel": "Cancel",
+  "contractStatusConfirmAcceptTitle": "Accept contract?",
+  "contractStatusConfirmRejectTitle": "Reject contract?",
+  "contractStatusConfirmStartTitle": "Start work?",
+  "contractStatusConfirmCompleteTitle": "Mark as completed?",
+  "contractStatusDecisionTitle": "Accept or reject?",
+  "contractStatusConfirmMessage": "This will update \"{name}\".",
+  "@contractStatusConfirmMessage": {
+    "description": "Confirmación al cambiar el estado de un contrato",
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "contractStatusSuccessAccepted": "Contract accepted.",
+  "contractStatusSuccessRejected": "Contract rejected.",
+  "contractStatusSuccessStarted": "Work started.",
+  "contractStatusSuccessCompleted": "Contract completed.",
+  "contractStatusErrorInvalidTransition": "That status change is not allowed.",
+  "contractStatusErrorUnknown": "We could not update the contract. Try again.",
+  "contractStatusSwipeHintBoth": "Swipe left to accept · right to reject",
+  "contractStatusSwipeHintForward": "Swipe left to update status",
+  "contractStatusDraftHint": "Waiting for the company to send it for approval",
+  "contractDetailTitle": "Contract detail",
+  "contractDetailCustomer": "Customer",
+  "contractDetailClients": "Clients and locations",
+  "contractDetailClientsHint": "Select a client or location to see its pending services.",
+  "contractDetailPendingServices": "Pending services",
+  "contractDetailOtherServices": "Other services",
+  "contractDetailNoPendingServices": "There are no pending services at this location.",
+  "contractDetailSiteNotFound": "We could not find that location in the contract.",
+  "contractDetailSitePendingCount": "{pending} pending of {total}",
+  "@contractDetailSitePendingCount": {
+    "placeholders": {
+      "pending": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "contractDetailServices": "Services",
+  "contractDetailTotal": "Total",
+  "contractDetailDates": "Dates",
+  "contractDetailOpenPdf": "Open PDF",
+  "contractDetailOpenMap": "View on map",
+  "contractDetailNoAddress": "No address available",
+  "contractDetailNoDetails": "This contract has no services yet.",
+  "contractDetailServiceFallback": "Service",
+  "contractDetailServiceStatusPending": "Pending",
+  "contractDetailServiceStatusInProgress": "In progress",
+  "contractDetailServiceStatusDelivered": "Delivered",
+  "contractDetailServiceStatusCancelled": "Cancelled",
+  "contractDetailServiceActionStart": "Start",
+  "contractDetailServiceActionDeliver": "Deliver",
+  "contractDetailServiceActionReject": "Reject",
+  "contractDetailServiceStatusUpdated": "Service status updated.",
+  "contractDetailServiceStatusSection": "Service status",
+  "contractDetailServiceStatusLockedHint": "Accept the contract to change each service's status.",
+  "contractDetailPriceLockedHint": "Prices can't be edited while the contract is in this state.",
+  "contractDetailEditPriceButton": "Edit unit price",
+  "contractDetailEditPrice": "Edit final price",
+  "contractDetailUnitPrice": "Unit price",
+  "contractDetailQuantity": "Quantity",
+  "contractDetailSubtotal": "Subtotal",
+  "contractDetailSavePrice": "Save price",
+  "contractDetailPriceUpdated": "Price updated.",
+  "contractDetailErrorInvalidPrice": "Enter a valid price.",
+  "contractDetailEvidenceTitle": "Photo evidence",
+  "contractDetailBefore": "Before",
+  "contractDetailAfter": "After",
+  "contractDetailNoEvidence": "No photos yet.",
+  "contractDetailAddPhoto": "Add photo",
+  "contractDetailTakePhoto": "Take a photo",
+  "contractDetailGallery": "Choose from gallery",
+  "contractDetailImageLimit": "Each evidence section supports up to 50 photos.",
+  "contractDetailCommentsLabel": "Service comments",
+  "contractDetailSaveEvidence": "Save evidence",
+  "contractDetailEvidenceSaved": "Evidence updated.",
+  "contractDetailEvidenceLockedHint": "You can't modify evidence or extras while the contract is in this state.",
+  "contractDetailExtrasTitle": "Extra services",
+  "contractDetailAddExtra": "Add extra service",
+  "contractDetailEditExtra": "Edit extra",
+  "contractDetailDeleteExtra": "Delete",
+  "contractDetailSaveExtra": "Save extra",
+  "contractDetailNoExtras": "No extra services yet.",
+  "contractDetailExtraFallback": "Extra service",
+  "contractDetailExtraServiceLabel": "Extra service",
+  "contractDetailExtraSearchLabel": "Search extra service",
+  "contractDetailExtraSearchEmpty": "No extras match your search.",
+  "contractDetailExtraDescriptionLabel": "Short description",
+  "contractDetailExtraPriceLabel": "Price",
+  "contractDetailExtraPriceHint": "The extra price is informational and does not change the contract total.",
+  "contractDetailExtraCatalogEmpty": "This company has no active extra services.",
+  "contractDetailExtraCatalogError": "We could not load the extra services catalog.",
+  "contractDetailExtraLimit": "Each service supports up to 20 extras.",
+  "contractDetailExtraLimitReached": "Extra limit reached",
+  "contractDetailExtraAdded": "Extra service added.",
+  "contractDetailExtraUpdated": "Extra service updated.",
+  "contractDetailExtraDeleted": "Extra service deleted.",
+  "contractDetailExtraDeleteTitle": "Delete extra service?",
+  "contractDetailUploadProgress": "Uploading {uploaded} of {total}",
+  "@contractDetailUploadProgress": {
+    "placeholders": {
+      "uploaded": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "scheduleSectionPending": "Pending",
+  "scheduleSectionActive": "Active",
+  "scheduleSectionCompleted": "Completed",
+  "scheduleSectionRejected": "Rejected",
+  "scheduleFilterAll": "All",
+  "scheduleFilterPending": "Pending approval",
+  "scheduleUnscheduled": "Unscheduled",
+  "scheduleDayTasksTitle": "Day's tasks",
+  "scheduleUnscheduledTitle": "Unscheduled contracts",
+  "scheduleNoUnscheduled": "No unscheduled contracts.",
+  "scheduleNoTasksForDay": "No tasks scheduled for this day.",
+  "scheduleNoPendingForDay": "No contracts pending approval for this day.",
+  "scheduleTaskCount": "{count, plural, =0{No tasks} =1{1 task} other{{count} tasks}}",
+  "@scheduleTaskCount": {
+    "description": "Cantidad de tareas del día seleccionado",
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "homeAssignedContracts": "Assigned contracts",
+  "homeContractsTotal": "{count} total",
+  "@homeContractsTotal": {
+    "description": "Total assigned contracts under the active contracts metric",
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "homeGreeting": "Hi, {name}",
+  "@homeGreeting": {
+    "description": "Saludo del header del home",
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "homeSummary": "Your operation at a glance · {date}",
+  "@homeSummary": {
+    "description": "Subtítulo del header del home con la fecha actual",
+    "placeholders": {
+      "date": {"type": "DateTime", "format": "MMMd"}
+    }
+  },
+  "homeActiveProjects": "Active contracts",
+  "homeDeltaThisMonth": "+{count} this month",
+  "@homeDeltaThisMonth": {
+    "description": "Variación mensual bajo la métrica de contratos activos",
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "homePendingContracts": "Pending contracts",
+  "homeRejectedCount": "{count} rejected",
+  "@homeRejectedCount": {
+    "description": "Contratos rechazados/cancelados bajo la métrica de pendientes",
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "homeTasksToday": "Tasks today",
+  "homeCriticalCount": "{count} critical",
+  "@homeCriticalCount": {
+    "description": "Cantidad de tareas críticas bajo la métrica de tareas (dashboard estático)",
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "homeProgressLabel": "PROGRESS",
+  "@homeProgressLabel": {
+    "description": "Etiqueta dentro del anillo de avance"
+  },
+  "homeCompleted": "Completed",
+  "homeInProgress": "Active",
+  "homePending": "Pending",
+  "homeMyProjects": "My contracts",
+  "homeStageShell": "Shell work",
+  "homeStageStructure": "Structure",
+  "homeStageFinishes": "Finishes",
+  "navHome": "Home",
+  "navPanel": "Panel",
+  "navCalendar": "Calendar",
+  "navSettings": "Settings",
+  "navSchedule": "Schedule",
+  "navMessages": "Messages",
+  "navAiChat": "AI Chat",
+  "scheduleHeaderTitle": "Schedule",
+  "@scheduleHeaderTitle": {
+    "description": "Título del encabezado de la pestaña de agenda del vendor"
+  },
+  "scheduleHeaderSubtitle": "Your contracts by status",
+  "@scheduleHeaderSubtitle": {
+    "description": "Subtítulo del encabezado de la pestaña de agenda del vendor"
+  },
+  "scheduleSectionToday": "Today",
+  "scheduleSectionUpcoming": "Upcoming",
+  "scheduleStatusConfirmed": "Confirmed",
+  "scheduleStatusPending": "Pending",
+  "messagingHeaderTitle": "Messages",
+  "@messagingHeaderTitle": {
+    "description": "Título del encabezado de la pestaña de mensajería del vendor"
+  },
+  "messagingHeaderSubtitle": "Chat with your clients and team",
+  "@messagingHeaderSubtitle": {
+    "description": "Subtítulo del encabezado de la pestaña de mensajería del vendor"
+  },
+  "aiChatConversationsTitle": "AI Maintenance Chat",
+  "aiChatConversationsSubtitle": "Ask for help with paint, repairs, cleaning, resurfacing, electrical safety, and field decisions.",
+  "aiChatNewConversation": "New chat",
+  "aiChatUntitledConversation": "New conversation",
+  "aiChatEmptyTitle": "Start your first AI chat",
+  "aiChatEmptyMessage": "Use the assistant for maintenance steps, material estimates, safety checks, or troubleshooting in the field.",
+  "aiChatDeleteConversationTitle": "Delete conversation?",
+  "aiChatDeleteConversationMessage": "This removes the conversation and its messages.",
+  "aiChatConversationDeleted": "Conversation deleted.",
+  "aiChatMessageCount": "{count, plural, =0{No messages yet} =1{1 message} other{{count} messages}}",
+  "@aiChatMessageCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "aiChatSafetyDisclaimer": "AI recommendations are for guidance only. Major electrical, plumbing, HVAC, lead/asbestos, or hazardous work requires a licensed professional.",
+  "aiChatRetryMessage": "Retry",
+  "aiChatTyping": "Writing…",
+  "aiChatInputHint": "Ask about a maintenance task…",
+  "aiChatSendMessage": "Send message",
+  "aiChatErrorInvalid": "Check your message and try again.",
+  "aiChatErrorForbidden": "Your vendor account cannot use the assistant right now.",
+  "aiChatErrorNotFound": "We could not find that conversation.",
+  "aiChatErrorRateLimited": "You reached today’s AI message limit. Try again tomorrow.",
+  "aiChatErrorUnavailable": "The AI assistant is not available right now.",
+  "aiChatWelcomeTitle": "How can I help on this job?",
+  "aiChatWelcomeMessage": "Describe the problem, surface, material, or safety concern. The assistant will answer with practical steps.",
+  "aiChatPromptPaint": "What paint should I use for a humid bathroom?",
+  "aiChatPromptMold": "How do I prepare a wall with mold before painting?",
+  "aiChatPromptResurfacing": "Guide me through resurfacing a fiberglass bathtub.",
+  "aiChatAttachImage": "Attach image",
+  "aiChatChooseGallery": "Choose from gallery",
+  "aiChatChooseCamera": "Take a photo",
+  "aiChatRemoveImage": "Remove image",
+  "aiChatImageLimit": "You can attach up to 3 images per message.",
+  "aiChatImageTooLarge": "That image is too large. Choose an image under 10 MB.",
+  "aiChatImageUnsupported": "Use a JPEG, PNG, GIF, or WebP image.",
+  "aiChatHoldToTalk": "Hold to talk",
+  "aiChatReleaseToStop": "Release to stop",
+  "aiChatStartDictation": "Start dictation",
+  "aiChatStopDictation": "Stop dictation",
+  "aiChatListening": "Listening",
+  "aiChatMicPermissionDenied": "Microphone permission is required to dictate a message.",
+  "aiChatSpeechUnavailable": "Speech recognition is not available on this device.",
+  "feedbackOk": "Got it",
+  "@feedbackOk": {
+    "description": "Botón de cierre del modal global de feedback"
+  },
+  "feedbackSuccessTitle": "Success",
+  "@feedbackSuccessTitle": {
+    "description": "Título por defecto del feedback de éxito"
+  },
+  "feedbackErrorTitle": "Something went wrong",
+  "@feedbackErrorTitle": {
+    "description": "Título por defecto del feedback de error"
+  },
+  "feedbackWarningTitle": "Attention",
+  "@feedbackWarningTitle": {
+    "description": "Título por defecto del feedback de advertencia"
+  },
+  "feedbackInfoTitle": "Notice",
+  "@feedbackInfoTitle": {
+    "description": "Título por defecto del feedback informativo"
+  },
+  "chatSearchConversationsHint": "Search conversations",
+  "@chatSearchConversationsHint": {
+    "description": "Placeholder del buscador de la lista de conversaciones"
+  },
+  "chatEmptyConversationsTitle": "No conversations yet",
+  "@chatEmptyConversationsTitle": {
+    "description": "Título del estado vacío de la lista de conversaciones"
+  },
+  "chatEmptyConversationsHint": "Start a chat with someone on your team using the + button.",
+  "@chatEmptyConversationsHint": {
+    "description": "Ayuda del estado vacío de la lista de conversaciones"
+  },
+  "chatNoResults": "No conversations match your search.",
+  "@chatNoResults": {
+    "description": "Estado vacío al buscar conversaciones sin coincidencias"
+  },
+  "chatNoCompanyTitle": "Select a company",
+  "@chatNoCompanyTitle": {
+    "description": "Título cuando no hay empresa ACTIVE seleccionada para chatear"
+  },
+  "chatNoCompanyHint": "Pick a company you're linked to before starting a chat.",
+  "@chatNoCompanyHint": {
+    "description": "Ayuda cuando no hay empresa ACTIVE seleccionada para chatear"
+  },
+  "chatNewChat": "New chat",
+  "@chatNewChat": {
+    "description": "Título del sheet para iniciar un chat y tooltip del botón +"
+  },
+  "chatSearchUsersHint": "Search by name or email",
+  "@chatSearchUsersHint": {
+    "description": "Placeholder del buscador de usuarios del sheet nuevo chat"
+  },
+  "chatNoUsersFound": "No users found",
+  "@chatNoUsersFound": {
+    "description": "Estado vacío de la búsqueda de usuarios"
+  },
+  "chatOnline": "Online",
+  "@chatOnline": {
+    "description": "Subtítulo de presencia cuando el otro usuario está en línea"
+  },
+  "chatTyping": "typing…",
+  "@chatTyping": {
+    "description": "Subtítulo cuando el otro usuario está escribiendo"
+  },
+  "chatMessageHint": "Message",
+  "@chatMessageHint": {
+    "description": "Placeholder del campo de texto del composer"
+  },
+  "chatToday": "Today",
+  "@chatToday": {
+    "description": "Separador de día para mensajes de hoy"
+  },
+  "chatYesterday": "Yesterday",
+  "@chatYesterday": {
+    "description": "Separador de día y hora relativa para ayer"
+  },
+  "chatPhotoLabel": "Photo",
+  "@chatPhotoLabel": {
+    "description": "Texto del último mensaje cuando solo contiene imágenes"
+  },
+  "chatSendFailed": "Couldn't send the message.",
+  "@chatSendFailed": {
+    "description": "Aviso cuando el envío de un mensaje falla"
+  },
+  "chatRetry": "Retry",
+  "@chatRetry": {
+    "description": "Acción para reintentar un mensaje fallido"
+  },
+  "chatDiscard": "Discard",
+  "@chatDiscard": {
+    "description": "Acción para descartar un mensaje fallido"
+  },
+  "chatReconnecting": "Reconnecting…",
+  "@chatReconnecting": {
+    "description": "Banner mientras el socket del chat se reconecta"
+  },
+  "chatUnavailable": "Chat isn't available for this account.",
+  "@chatUnavailable": {
+    "description": "Banner cuando el servidor rechaza la sesión del chat"
+  },
+  "chatErrorLoading": "Couldn't load the chat.",
+  "@chatErrorLoading": {
+    "description": "Estado de error al cargar conversaciones o mensajes"
+  },
+  "chatConversationNotFound": "This conversation is not available.",
+  "@chatConversationNotFound": {
+    "description": "Error al abrir una conversación inexistente o ajena"
+  },
+  "chatStartOfConversation": "Say hi to start the conversation.",
+  "@chatStartOfConversation": {
+    "description": "Estado vacío de una conversación sin mensajes"
+  },
+  "navPayroll": "Payroll",
+  "payrollHeaderTitle": "Payroll & Payments",
+  "payrollHeaderSubtitle": "Track your earnings and payments",
+  "payrollStatTotalPaid": "Total Paid",
+  "payrollStatPending": "Pending",
+  "payrollStatNext": "Next Payment",
+  "payrollFilterAll": "All",
+  "payrollFilterPaid": "Paid",
+  "payrollFilterPending": "Pending",
+  "payrollFilterOverdue": "Overdue",
+  "payrollEmptyState": "No payments found",
+  "payrollDetailTitle": "Payment Detail",
+  "payrollDetailAmount": "Amount",
+  "payrollDetailStatus": "Status",
+  "payrollDetailDate": "Date",
+  "payrollDetailDueDate": "Due Date",
+  "payrollDetailPaymentDate": "Payment Date",
+  "payrollDetailReference": "Reference",
+  "payrollDetailContract": "Contract / Project",
+  "payrollDetailInvoiceAction": "Download Receipt"
+}
